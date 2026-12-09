@@ -1,0 +1,28 @@
+.input-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.input-row input {
+  flex: 1;
+  padding: 12px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.input-row button {
+  padding: 12px 20px;
+  font-size: 1rem;
+  background: #4f7cff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.input-row button:disabled {
+  background: #a5b8f0;
+  cursor: not-allowed;
+}
